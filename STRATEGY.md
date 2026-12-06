@@ -14,7 +14,7 @@
 2. **Unambiguous single number.** The only dollar figure that is a price is $45,200. The `$45,000` figure is named as the *level* being defended, not a second call, and `2.9%` is a percentage move, not a price — the call itself is unmistakable at a glance.
 3. **Concrete level, not generic momentum.** The reasoning names a real, checkable level — the reclaimed $45,000 round number — plus the concrete driver behind it (today's 2.9% bounce) and the mechanism (buyers defending the level into the UTC close). It is not "momentum" or "sentiment": a reader can verify $45,000 was reclaimed and see whether buyers held it.
 4. **Findable in ~5 seconds, no hedging.** Price first, reason second, one line. No "could", "maybe", "if", or conditional ladder. The sentence reads as a trading-desk call, not an essay.
-5. **Short — one sentence.** 122 characters, a single sentence. Nothing padded.
+5. **Short — one sentence.** 114 characters, a single sentence. Nothing padded.
 
 ## The candidates (drafted and scored, best kept)
 
@@ -64,3 +64,7 @@ Rejected: a fade back below $45,000 fights the day's direction, and the sentence
 | **Total** | **24** | |
 
 Rejected: strong on form, weak on plausibility — it needs a further +1.5% in ~4 hours on top of an already +2.9% day, with no fresh catalyst named. A judge comparing it with A sees a bolder but less grounded number; A is the call a trading desk would actually make.
+
+## Revision note (2026-12-06, after the first build)
+
+The call itself is unchanged — $45,200 with the same reason. `main.py` was revised in a second pass: a comment block now records *why* $45,200 wins (a single falsifiable target just above the reclaimed $45,000 level, grounded in the live $45,089 spot and the +2.9% bounce), and a `validate()` step now checks the output before writing it — one line, 1–280 chars, exactly one staked price call after "closes at" (the $45,000 figure is the defended level, not a second call). The entry text is byte-identical to the first build; the revision only makes the reasoning explicit and the gate self-checking. This note also corrects a typo in the strategy above (the entry is 114 characters, not 122).
